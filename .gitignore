@@ -1,0 +1,13 @@
+videos/
+build/
+logs/
+manifests/
+.tools/
+*.mp4
+*.mp4.part
+*.wav
+*.jpg
+*.png
+__pycache__/
+*.pyc
+.env
