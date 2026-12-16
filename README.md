@@ -131,8 +131,10 @@ HappyWan bills per generated video second, not per LLM token:
 | 720P | $0.10 |
 | 1080P | $0.20 |
 
-The four 45 s demo clips therefore cost about $2.25 each. Your actual Token
-Plan credits are settled by Alibaba and may differ.
+The four 45 s demo clips therefore cost about $2.25 each. That figure is the
+full price with no upscaling: the 4× Real-ESRGAN pass runs on your own machine
+and adds no API cost. Your actual Token Plan credits are settled by Alibaba and
+may differ.
 
 ## License
 
