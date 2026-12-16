@@ -131,10 +131,13 @@ HappyWan bills per generated video second, not per LLM token:
 | 720P | $0.10 |
 | 1080P | $0.20 |
 
-The four 45 s demo clips therefore cost about $2.25 each. That figure is the
-full price with no upscaling: the 4× Real-ESRGAN pass runs on your own machine
-and adds no API cost. Your actual Token Plan credits are settled by Alibaba and
-may differ.
+The four 45 s demo clips therefore cost about **$2.25 each** when generated at
+480P with no upscaling. The 4× Real-ESRGAN pass then runs locally on your own
+machine, so it adds no API cost. Compared with generating natively at 1080P
+($0.20/s, about **$9.00** for 45 s), upscaling locally saves roughly **$6.75 per
+video** — about **$27** across the four clips — and the upscaled output
+(3416×1920) is even larger than native 1080P. Your actual Token Plan credits are
+settled by Alibaba and may differ.
 
 ## License
 
